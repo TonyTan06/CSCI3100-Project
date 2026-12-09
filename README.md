@@ -19,6 +19,7 @@
 11. [Development Process and CI/CD](#11-development-process-and-cicd)
 12. [Known Limitations](#12-known-limitations)
 13. [Acknowledgements and AI Assistance](#13-acknowledgements-and-ai-assistance)
+14. [Demonstration Video](#14-demonstration-video)
 
 ## 1. Project Overview
 
@@ -342,7 +343,6 @@ stateDiagram-v2
     Waitlisted --> Cancelled: Volunteer cancels
     Cancelled --> Confirmed: Eligible re-registration with available capacity
     Cancelled --> Waitlisted: Eligible re-registration when shift is full
-```cancels
 ```
 
 Attendance is tracked separately from registration status.
@@ -1215,17 +1215,20 @@ operate as expected.
 - GitHub Actions:
   https://github.com/TonyTan06/CSCI3100-Project/actions
 
-- Verified CI Run:
-  [Successful CI Run](https://github.com/TonyTan06/CSCI3100-Project/actions/runs/45368405908)
-- Verified Commit:
-  `ae3c59e550afaa40d2752522b5e5208345dd510f`
+- Verified Application CI Run:
+  https://github.com/TonyTan06/CSCI3100-Project/actions/runs/48244726805
+
+- Verified Application Commit:
+  `fb16c4888ce28a0f5aae3f1d5bf986dab392f0ca`
 
 - Live Application:
   https://csci3100-project-production.up.railway.app/
 
-The exact submitted commit SHA and its corresponding
-successful CI run will be identified in the final
-submission materials.
+The verified application version passed all automated tests,
+code quality checks, and security scans.
+
+The exact final submission commit SHA and its corresponding
+CI run are provided in the Blackboard submission.
 
 ## 12. Known Limitations
 
