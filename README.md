@@ -1427,3 +1427,11 @@ originality, functionality, and quality of the final submission.
 Third-party resources and AI assistance are acknowledged in
 accordance with the course's academic integrity and AI assistance
 requirements.
+
+## 14. Demonstration Video
+
+The following demonstration video presents the main application
+workflows, core business rules, authorization restrictions,
+and automated testing results.
+
+[Watch the VolunteerHub Demo Video on YouTube](https://youtu.be/acsoyFQ71BA)
