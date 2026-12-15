@@ -68,7 +68,7 @@ group :test do
   gem "selenium-webdriver"
 
   # Use Cucumber for BDD acceptance testing
-  gem "cucumber-rails", "~> 4.1", require: false
+  gem "cucumber-rails", "~> 4.2", require: false
 
   # Clean database records between Cucumber scenarios
   gem "database_cleaner"
